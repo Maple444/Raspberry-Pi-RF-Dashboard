@@ -7,4 +7,7 @@ Takes output data from ReadSb and uses a Python script to make it into a readabl
 
 In the future, a web dashboard that can be enable on a working Linux server or Docker container will be added.
 
-> Readme last updated April 11th, 2026
+#### UPDATE (12/3/26)
+I've been wanting to return to this project for quite some time, but unfortunately, my Linux server is being moved from overseas to my current home. Because of this, activity has been spare on this project. I intend to return to once I receive my server sometime in early 2027.
+
+> README last updated December 3rd, 2026
